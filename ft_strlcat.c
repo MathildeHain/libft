@@ -6,7 +6,7 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:20:38 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/20 22:26:50 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 04:07:05 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,10 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	i;
 
 	len_src = ft_strlen(src);
-	len_dst = ft_strlen(dst);
-	if (size <= len_dst)
+	len_dst = 0;
+	while (len_dst < size && dst[len_dst])
+		len_dst++;
+	if (len_dst == size)
 		return (size + len_src);
 	i = 0;
 	while (src[i] && len_dst + i < size - 1)
