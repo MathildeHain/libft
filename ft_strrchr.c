@@ -6,7 +6,7 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:05:32 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:44:58 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:19:44 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	int	len_s;
+	size_t	len_s;
 
 	len_s = ft_strlen(s);
 	if ((char)c == 0)

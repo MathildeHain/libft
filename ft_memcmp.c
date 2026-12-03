@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:49:41 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/20 21:45:12 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:25:37 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {

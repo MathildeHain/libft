@@ -6,13 +6,15 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 11:42:08 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:43:57 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:19:21 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <stddef.h>
+
 char	*ft_strchr(const char *s, int c)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (s[i])

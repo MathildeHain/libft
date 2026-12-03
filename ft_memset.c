@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 03:03:42 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:43:33 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:26:16 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 void	*ft_memset(void *s, int c, size_t n)
 {

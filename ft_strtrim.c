@@ -6,12 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 03:28:41 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:45:04 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:29:21 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {

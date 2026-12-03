@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:31:48 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/20 18:58:28 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:25:19 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

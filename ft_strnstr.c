@@ -6,12 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 18:01:53 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:44:52 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:28:23 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
-#include <stdlib.h>
+#include <stddef.h>
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {

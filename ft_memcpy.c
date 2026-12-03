@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 05:25:18 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/20 22:27:06 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:25:56 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:39:35 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 08:44:44 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:28:02 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {

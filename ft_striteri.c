@@ -6,11 +6,11 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 04:18:38 by mathain           #+#    #+#             */
-/*   Updated: 2026/11/18 04:23:39 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 02:27:13 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <stddef.h>
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
